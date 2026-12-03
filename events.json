@@ -9,7 +9,7 @@
     "end": "2026-12-06T19:00:00-05:00",
     "location": "Renaissance Plaza",
     "firstSeen": "2026-11-27",
-    "lastSeen": "2026-12-01",
+    "lastSeen": "2026-12-03",
     "removedFromFeed": true
   },
   "chanukah-on-ice-2026": {
@@ -22,7 +22,7 @@
     "end": "2026-12-07T20:00:00-05:00",
     "location": "Ebersole Rink",
     "firstSeen": "2026-11-27",
-    "lastSeen": "2026-12-01",
+    "lastSeen": "2026-12-03",
     "removedFromFeed": false
   },
   "manhattanville-menorah-lighting-2026": {
@@ -35,7 +35,7 @@
     "end": "2026-12-08T19:00:00-05:00",
     "location": "Reid Castle, Manhattanville University",
     "firstSeen": "2026-12-01",
-    "lastSeen": "2026-12-01",
+    "lastSeen": "2026-12-03",
     "removedFromFeed": true
   }
 }
